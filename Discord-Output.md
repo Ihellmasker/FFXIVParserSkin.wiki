@@ -1,3 +1,7 @@
+# Enabling Discord output
+
+_The images used in this section are old and will be updated soon._
+
 This quick and simple guide should help you get the Discord outputting working with the Parser skin!
 
 You can create a Webhook on any Discord text channel, using an existing one or a new one, it's up to you!
@@ -24,3 +28,11 @@ You can create a Webhook on any Discord text channel, using an existing one or a
 Now you should be able to use the Push to Discord!
 
 ![Discord output](http://pub.andysthings.com/parser/discord-output.png)
+
+# Enabling auto-posting
+
+_Coming soon._
+
+# Customising Discord output
+
+_Coming soon._
